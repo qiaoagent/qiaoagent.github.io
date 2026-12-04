@@ -7,6 +7,7 @@
   --muted:     #666666;
   --link:      #888888;
   --border:    #d8d4cc;
+  --page-width: 1040px;
   --sidebar:   176px;   /* photo column */
   --gutter:    56px;    /* space between photo column and content */
 }
@@ -69,7 +70,7 @@ nav {
   display: grid;
   grid-template-columns: calc(var(--sidebar) + var(--gutter)) 1fr auto;
   align-items: baseline;
-  max-width: 1020px;
+  max-width: var(--page-width);
   margin: 0 auto;
   padding: 18px 40px;
 }
@@ -102,7 +103,7 @@ nav {
 
 /* ─── Main & Tabs ──────────────────────────────────────────────── */
 main {
-  max-width: 1020px;
+  max-width: var(--page-width);
   margin: 0 auto;
   padding: 0 40px 80px;
 }
@@ -758,7 +759,7 @@ footer {
   border-top: 1px solid var(--border);
   color: var(--muted);
   font-size: 0.8rem;
-  max-width: 1020px;
+  max-width: var(--page-width);
   margin: 0 auto;
 }
 
